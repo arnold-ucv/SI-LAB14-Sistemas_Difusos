@@ -1,11 +1,5 @@
 # LABORATORIO 14: SISTEMAS DIFUSOS
 ## Sistema Difuso para la Evaluación de Prioridad de Becas
-
-![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebook-orange?logo=googlecolab)
-![Scikit-Fuzzy](https://img.shields.io/badge/Scikit--Fuzzy-Fuzzy%20Logic-green)
-![Estado](https://img.shields.io/badge/Estado-Completado-success)
-
 ## 1. Descripción del proyecto
 
 Este laboratorio desarrolla un sistema inteligente basado en **lógica difusa (Fuzzy Logic)** para evaluar la prioridad de asignación de becas estudiantiles, considerando diferentes criterios académicos y de participación.
